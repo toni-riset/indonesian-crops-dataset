@@ -13,10 +13,10 @@ This repository provides a curated dataset of Indonesian agricultural crop image
 
 | Class / Crop | Scientific Name | Total Images | Resolution | Capture Angle |
 | :--- | :--- | :---: | :---: | :--- |
-| **Sorghum** | *Sorghum bicolor* | `[e.g., 500]` | `[e.g., 4000 x 3000 px]` | `[e.g., Top-down / Oblique]` |
-| **Tobacco** | *Nicotiana tabacum* | `[e.g., 500]` | `[e.g., 4000 x 3000 px]` | `[e.g., Top-down / Oblique]` |
-| **Cabbage** | *Brassica oleracea* | `[e.g., 500]` | `[e.g., 4000 x 3000 px]` | `[e.g., Top-down / Oblique]` |
-| **Total** | — | **`[e.g., 1,500]`** | — | — |
+| **Sorghum** | *Sorghum bicolor* | 140 | 5280 × 2970 px | Top-down |
+| **Tobacco** | *Nicotiana tabacum* | 24 | 5280 × 2970 px | Top-down |
+|   |   |   |   |   |
+| **Total** | — | ** 164 ** | — | — |
 
 ---
 
