@@ -5,7 +5,7 @@
 ![Task](https://img.shields.io/badge/Task-Image%20Classification%20%7C%20Object%20Detection-green.svg)
 
 ## 📌 Overview
-This repository provides a curated dataset of Indonesian agricultural crop images—including **sorghum** (*Sorghum bicolor*), **tobacco** (*Nicotiana tabacum*), **cabbage** (*Brassica oleracea*), and additional regional crops. The dataset is designed to support research in computer vision, precision agriculture, remote sensing, and machine learning.
+This repository provides a curated dataset of Indonesian agricultural crop images—including **sorghum** (*Sorghum bicolor*), **tobacco** (*Nicotiana tabacum*), and additional regional crops. The dataset is designed to support research in computer vision, precision agriculture, remote sensing, and machine learning.
 
 ---
 
