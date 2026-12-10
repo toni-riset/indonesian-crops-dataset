@@ -13,10 +13,10 @@ This repository provides a curated dataset of Indonesian agricultural crop image
 
 | Class / Crop | Scientific Name | Total Images | Resolution | Capture Angle |
 | :--- | :--- | :---: | :---: | :--- |
-| **Sorghum** | *Sorghum bicolor* | 140 | 5280 × 2970 px | Top-down |
-| **Tobacco** | *Nicotiana tabacum* | 24 | 5280 × 2970 px | Top-down |
+| **Sorghum** | *Sorghum bicolor* | 137 | 5280 × 2970 px | Top-down |
+| **Tobacco** | *Nicotiana tabacum* | 22 | 5280 × 2970 px | Top-down |
 |   |   |   |   |   |
-| **Total** | — | ** 164 ** | — | — |
+| **Total** | — | ** 158 ** | — | — |
 
 ---
 
