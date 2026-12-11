@@ -26,7 +26,7 @@ This repository provides a curated dataset of Indonesian agricultural crop image
 * **Altitude / Distance:** 5–15 meters AGL
 * **Lighting Conditions:** Natural daylight, morning to afternoon (08:00 – 12:00 WIB)
 * **File Format:** .JPG
-* **Color Space:** RGB]
+* **Color Space:** RGB
 
 ---
 
