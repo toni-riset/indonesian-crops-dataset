@@ -1,4 +1,4 @@
-# Indonesian Crops Image Dataset (Sorghum, Tobacco, Cabbage, and More)
+# Indonesian Crops Image Dataset (Sorghum, Tobacco, and More)
 
 ![License](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)
 ![Dataset Version](https://img.shields.io/badge/Version-1.0.0-blue.svg)
@@ -16,7 +16,7 @@ This repository provides a curated dataset of Indonesian agricultural crop image
 | **Sorghum** | *Sorghum bicolor* | 137 | 5280 × 2970 px | Top-down |
 | **Tobacco** | *Nicotiana tabacum* | 22 | 5280 × 2970 px | Top-down |
 |   |   |   |   |   |
-| **Total** | — | ** 158 ** | — | — |
+| **Total** | — | **159** | — | — |
 
 ---
 
@@ -36,13 +36,13 @@ This repository provides a curated dataset of Indonesian agricultural crop image
 indonesian-crops-dataset/
 ├── raw/
 │   ├── sorghum/
-│   │   ├── sorghum_0001.jpg
+│   │   ├── DJI_0372.JPG
 │   │   └── ...
 │   ├── tobacco/
-│   │   ├── tobacco_0001.jpg
+│   │   ├── DJI_0290.JPG
 │   │   └── ...
-│   └── cabbage/
-│       ├── cabbage_0001.jpg
+│   └── ....../
+│       ├── ...jpg
 │       └── ...
 ├── annotations/          # Optional: YOLO (.txt), COCO (.json), or Pascal VOC (.xml)
 ├── scripts/              # Optional: Preprocessing, color selection, or data split scripts
